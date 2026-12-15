@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: azure-mgmt-loganalytics
-  version: "14.0.0"
+  version: "14.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 200ecc8744b616c67b40a2e39d11831a0606021db8a199c79bfc246f8806ad35
+  sha256: d1ac95eba22a0590137955aca40c25d07e59048156399bfc3804d78e190f024b
 
 build:
   number: 0
